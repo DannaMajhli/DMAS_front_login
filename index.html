@@ -1,0 +1,55 @@
+ 
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Página de Inicio</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-left">
+  <a href="index.html" class="nav-logo">MiSitio</a>
+  <a href="index.html" class="nav-link">Home</a>
+  <a href="about.html" class="nav-link">About Us</a>
+    </div>
+    <div class="nav-right">
+      <span id="userName" class="user-name"></span>
+      <button id="loginBtn" class="icon-btn" title="Login">
+        <span class="login-icon">🔒</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Secciones principales -->
+  <main>
+    <section id="home">
+      <h1>Bienvenido a MiSitio</h1>
+      <p>Esta es una pagina de inicio sencilla con navegacion y login modal.</p>
+    </section>
+    
+  </main>
+
+ <div id="loginModal" class="modal">
+  <div class="modal-content">
+    <span id="closeModal" class="close">&times;</span>
+    <h2>Login</h2>
+    <form id="formLogin">
+      <input type="text" id="login" placeholder="Usuario" required>
+      <input type="password" id="password" placeholder="Contraseña" required>
+      <button type="submit">Ingresar</button>
+    </form>
+  </div>
+</div>
+
+  <script src="app.js"></script>
+  
+  <footer class="footer">
+  <p>Danna Majhli Avalos Santos — 21 de Octubre de 2025</p>
+</footer>
+
+</body>
+</html>
